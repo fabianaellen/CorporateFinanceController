@@ -38,4 +38,4 @@ O arquivo `ETAPA4.sql` contém a estrutura e os dados do banco de dados.
 2. Importe o arquivo `ETAPA4.sql` no MySQL Workbench.
 3. Configure os dados de conexão na classe `Conexao.java`.
 4. Abra o projeto no NetBeans.
-5. Execute o projeto.
+5. Execute o projeto.Adiciona projeto Java e banco de dados
