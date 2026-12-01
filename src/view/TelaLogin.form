@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+<Properties>
+<Property name="defaultCloseOperation" type="int" value="3"/>
+<Property name="title" type="java.lang.String" value="Controle financeiro - Login"/>
+</Properties>
+<SyntheticProperties>
+<SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+<SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+</SyntheticProperties>
+<AuxValues>
+<AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+<AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+<AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+<AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+<AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+<AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+<AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+<AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+<AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+</AuxValues>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout">
+<Property name="useNullLayout" type="boolean" value="true"/>
+</Layout>
+<SubComponents>
+<Container class="javax.swing.JPanel" name="pnlTopo">
+<Properties>
+<Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="5c" green="34" red="17" type="rgb"/>
+</Property>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="0" y="0" width="520" height="46"/>
+</Layout>
+</Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout">
+<Property name="useNullLayout" type="boolean" value="true"/>
+</Layout>
+<SubComponents>
+<Component class="javax.swing.JLabel" name="lblLogoPequeno">
+<Properties>
+<Property name="text" type="java.lang.String" value=""/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="14" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+</Properties>
+<AuxValues>
+<AuxValue name="JavaCodeGenerator_CreateCodeCustom" type="java.lang.String" value="new javax.swing.JLabel(new view.LogoIcon(30, java.awt.Color.WHITE))"/>
+</AuxValues>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="8" y="7" width="32" height="32"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblTituloTopo">
+<Properties>
+<Property name="text" type="java.lang.String" value="Controle financeiro"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="18" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="ff" green="ff" red="ff" type="rgb"/>
+</Property>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="8" width="300" height="30"/>
+</Layout>
+</Constraints>
+</Component>
+</SubComponents>
+</Container>
+<Component class="javax.swing.JLabel" name="lblLogo">
+<Properties>
+<Property name="text" type="java.lang.String" value=""/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="14" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+</Properties>
+<AuxValues>
+<AuxValue name="JavaCodeGenerator_CreateCodeCustom" type="java.lang.String" value="new javax.swing.JLabel(new view.LogoIcon(110, new java.awt.Color(23, 52, 92)))"/>
+</AuxValues>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="205" y="58" width="110" height="110"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblTitulo">
+<Properties>
+<Property name="text" type="java.lang.String" value="Controle Financeiro"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="26" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+<Property name="horizontalAlignment" type="int" value="0"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="0" y="176" width="520" height="36"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblSubtitulo">
+<Properties>
+<Property name="text" type="java.lang.String" value="Organize suas finanças de forma simples"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="15" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+<Property name="horizontalAlignment" type="int" value="0"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="0" y="214" width="520" height="24"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblUsuario">
+<Properties>
+<Property name="text" type="java.lang.String" value="Usuário"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="14" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="258" width="200" height="22"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JTextField" name="txtUsuario">
+<Properties>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="15" style="0"/>
+</Property>
+<Property name="toolTipText" type="java.lang.String" value="Digite seu usuário"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="282" width="420" height="38"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblSenha">
+<Properties>
+<Property name="text" type="java.lang.String" value="Senha"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="14" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="00" type="rgb"/>
+</Property>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="330" width="200" height="22"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JPasswordField" name="txtSenha">
+<Properties>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="15" style="0"/>
+</Property>
+<Property name="toolTipText" type="java.lang.String" value="Digite sua senha"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="354" width="420" height="38"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblErro">
+<Properties>
+<Property name="text" type="java.lang.String" value=" "/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="14" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="00" green="00" red="d0" type="rgb"/>
+</Property>
+<Property name="horizontalAlignment" type="int" value="0"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="398" width="420" height="24"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JButton" name="btnEntrar">
+<Properties>
+<Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="b5" green="78" red="28" type="rgb"/>
+</Property>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="18" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="ff" green="ff" red="ff" type="rgb"/>
+</Property>
+<Property name="text" type="java.lang.String" value="Entrar"/>
+<Property name="borderPainted" type="boolean" value="false"/>
+<Property name="focusPainted" type="boolean" value="false"/>
+</Properties>
+<Events>
+<EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnEntrarActionPerformed"/>
+</Events>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="50" y="430" width="420" height="44"/>
+</Layout>
+</Constraints>
+</Component>
+<Component class="javax.swing.JLabel" name="lblDica">
+<Properties>
+<Property name="text" type="java.lang.String" value="Acesso de teste: admin / admin123"/>
+<Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+<Font name="Segoe UI" size="12" style="0"/>
+</Property>
+<Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+<Color blue="80" green="80" red="80" type="rgb"/>
+</Property>
+<Property name="horizontalAlignment" type="int" value="0"/>
+</Properties>
+<Constraints>
+<Layout class="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
+<AbsoluteConstraints x="0" y="490" width="520" height="22"/>
+</Layout>
+</Constraints>
+</Component>
+</SubComponents>
+</Form>
