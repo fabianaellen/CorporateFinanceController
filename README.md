@@ -42,3 +42,7 @@ O arquivo `ETAPA4.sql` contém o script para criação e configuração do banco
 4. Configurar a conexão na classe `Conexao.java`.
 5. Abrir o projeto no NetBeans.
 6. Executar a aplicação.
+
+## Atualização do projeto
+
+Projeto revisado e documentação atualizada para facilitar a instalação, configuração e execução do sistema.
